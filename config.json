@@ -1,0 +1,67 @@
+{
+    "bot_name": "CryptoSignal Pro",
+    "version": "1.0.0",
+    
+    "trading": {
+        "watchlist": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "ADAUSDT",
+            "DOTUSDT",
+            "LINKUSDT",
+            "MATICUSDT",
+            "AVAXUSDT",
+            "UNIUSDT",
+            "ATOMUSDT",
+            "LTCUSDT",
+            "ALGOUSDT"
+        ],
+        "interval": "1h",
+        "scan_interval_minutes": 15,
+        "min_confidence": 60,
+        "max_open_positions": 5
+    },
+    
+    "risk_management": {
+        "account_balance": 1000,
+        "risk_per_trade": 0.02,
+        "max_daily_loss": 0.06,
+        "stop_loss_atr_multiplier": 2,
+        "take_profit_atr_multiplier": 3
+    },
+    
+    "telegram": {
+        "enabled": true,
+        "bot_token": "8554017453:AAEm4k8PlRTnI-3_uV6ylFZogmPYGv-CDhw",
+        "chat_id": "1518728221",
+        "send_screenshot": false
+    },
+    
+    "notifications": {
+        "on_signal": true,
+        "on_trade": true,
+        "daily_summary": true,
+        "summary_time": "20:00"
+    },
+    
+    "backtesting": {
+        "enabled": false,
+        "start_date": "2024-01-01",
+        "end_date": "2024-12-31",
+        "initial_capital": 10000
+    },
+    
+    "paper_trading": {
+        "enabled": true,
+        "initial_balance": 1000
+    },
+    
+    "exchange": {
+        "name": "binance",
+        "testnet": true,
+        "api_key": "",
+        "api_secret": ""
+    }
+}
